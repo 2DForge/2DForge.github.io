@@ -116,8 +116,6 @@ With Harmony 25.0.1 or earlier, when an element is placed in the *Library* (TPL)
 {{< /alert >}}
 
 
-http://localhost:1313/en/posts/colour-palettes-antipollution-protocole/#step-1-switch-to-harmony-251
-
 ### Example
 
 With Harmony 25.0.1 or earlier, let's create 1 *asset* from each of the scenes *NewScene2*, *NewScene3* and *NewScene4*, put them in the Library (.tpl), then import these TPLs into *NewScene1*: 
@@ -146,6 +144,28 @@ The default colours (*Black*/*White*/*Red*/*Green*/*Blue*) sit in a palette with
 {{< /alert >}}
 
 </div>
+
+### Cost of a TPL import
+
+Taking our polluted example scene again, its 74 *palettes* contain **1,189 *palette_name* / *colour ID* entries**.
+
+Let's import into this scene a TPL whose pollution is **248 entries**: with Harmony 25.0.1 or earlier, that is what happens to a TPL created from a scene that polluted. Harmony then has to compare the TPL's entries with those of the scene. The number of operations depends on Toon Boom's algorithm, which we don't know:
++ if Harmony compares every pair of entries, this could, hypothetically, go up to **294,872 operations** (1,189 x 248);
++ if it looks up each *palette_name* / *colour ID* pair directly (lookup table), it will be in the order of **1,437 operations** (1,189 + 248).
+
+Once cleaned up, this scene has only 17 *palettes* for **181 entries**, and the cleaned-up TPL contains only 5 *palettes* for **31 entries**.
+
+Here are the operation counts for three import combinations:
+
+| Scene | TPL | All pairs (n x m) | Direct lookup (n + m) |
+|---|---|---|---|
+| Polluted (1,189) | Polluted (248) | 294,872 | 1,437 |
+| Polluted (1,189) | Cleaned-up (31) | 36,859 (8 times fewer) | 1,220 (1.2 times fewer) |
+| Cleaned-up (181) | Cleaned-up (31) | 5,611 (52.6 times fewer) | 212 (6.8 times fewer) |
+
+Whatever the algorithm, the gain goes in the same direction: between the polluted situation and the cleaned-up situation, Harmony has **6.8 to 52.6 times fewer operations** to perform.
+
+From experience, a TPL import time can drop from 30 seconds to 1 second between a polluted and a cleaned-up situation.
 
 ---
 
