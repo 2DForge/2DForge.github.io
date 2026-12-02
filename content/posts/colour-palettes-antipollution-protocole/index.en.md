@@ -336,7 +336,7 @@ From experience, a TPL import time can drop from 30 seconds to 1 second between 
 
 #### Example of a clean import
   Let's build shot *sh200* for the box-anim, from [Polo sans bobo](https://www.bigcompany.fr/polo-sans-bobo/)(© [Big Company](https://www.bigcompany.fr)), a production which has followed this protocol. This shot includes 4 TPLs: *pickaxe_v002*, *julietteSummer_v025*, *sophieSummer_v031*, *seatBelt_v002*. Each TPL carries its own *colour palette* along with only the common *palettes* it actually needs. All unused *palettes* have been deleted (the *shadow node* is disabled just to make the *shadow* drawings easier to see in this example).  
-  ![pickaxe TPL](pickaxe-TPL.webp "pickaxe_v002.tpl")
+  ![pickaxe TPL](pickaxe-TPL.webp "pickaxe_v002.tpl | ©BigCompanyProd_2025")
   ![JulietteSummer TPL](JulietteSummer-TPL.webp "JulietteSummer_v025.tpl | ©BigCompanyProd_2025")
   ![sophieSummer TPL](sophieSummer-TPL.webp "sophieSummer_v031.tpl | ©BigCompanyProd_2025")
   ![seatBelt TPL](seatBelt-TPL.webp "seatBelt_v002.tpl | ©BigCompanyProd_2025")
