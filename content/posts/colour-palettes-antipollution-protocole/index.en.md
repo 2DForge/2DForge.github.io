@@ -337,9 +337,9 @@ From experience, a TPL import time can drop from 30 seconds to 1 second between 
 #### Example of a clean import
   Let's build shot *sh200* for the box-anim, from [Polo sans bobo](https://www.bigcompany.fr/polo-sans-bobo/)(© [Big Company](https://www.bigcompany.fr)), a production which has followed this protocol. This shot includes 4 TPLs: *pickaxe_v002*, *julietteSummer_v025*, *sophieSummer_v031*, *seatBelt_v002*. Each TPL carries its own *colour palette* along with only the common *palettes* it actually needs. All unused *palettes* have been deleted (the *shadow node* is disabled just to make the *shadow* drawings easier to see in this example).  
   ![pickaxe TPL](pickaxe-TPL.webp "pickaxe_v002.tpl")
-  ![JulietteSummer TPL](JulietteSummer-TPL.webp "JulietteSummer_v025.tpl")
-  ![sophieSummer TPL](sophieSummer-TPL.webp "sophieSummer_v031.tpl")
-  ![seatBelt TPL](seatBelt-TPL.webp "seatBelt_v002.tpl")
+  ![JulietteSummer TPL](JulietteSummer-TPL.webp "JulietteSummer_v025.tpl | ©BigCompanyProd_2025")
+  ![sophieSummer TPL](sophieSummer-TPL.webp "sophieSummer_v031.tpl | ©BigCompanyProd_2025")
+  ![seatBelt TPL](seatBelt-TPL.webp "seatBelt_v002.tpl | ©BigCompanyProd_2025")
 
   Let's look at shot *sh200* once the build is done (import of all assets: TPLs & background):  
   in the *node view* you can see the 4 imported TPLs (pickaxe_v002, julietteSummer_v025, seatBelt_v002, sophieSummer_v031).  
@@ -347,7 +347,7 @@ From experience, a TPL import time can drop from 30 seconds to 1 second between 
   The 4 TPLs use the same 2 textures (T_Charcoal, T_Rough) from the POLO_PENCIL_TEXT *colour palette* for their *line*. The 2 characters each have a *Master Controller* (display: Dis_julietteSummer_MC and Dis_sophieSummer_MC); they use the same RIG *colour palette*, and their ground shadows use the same SHADOW *colour palette*.  
   All the common *palettes* share their *colours* with the TPLs that need them. No duplicates, no pollution!
 
-  ![palette import example](tpl-import.webp "Polo sans bobo | © Big Company")
+  ![palette import example](tpl-import.webp "Polo sans bobo | ©BigCompanyProd_2025")
   
 
 ### Step 6: Cleaning up *TPLs*

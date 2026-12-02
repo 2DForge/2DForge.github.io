@@ -337,10 +337,10 @@ Par expérience, un temps d'import de TPL peut passer de 30 secondes à 1 second
 
 #### Exemple d'import propre
   Buildons le plan *sh200* pour la box-anim, issu de [Polo sans bobo](https://www.bigcompany.fr/polo-sans-bobo/) (© [Big Company](https://www.bigcompany.fr)) une production qui a suivi ce protocole. Ce plan comprend les 4 TPLs  : *pickaxe_v002*,  *julietteSummer_v025*, *sophieSummer_v031*, *seatBelt_v002*. Chacun des TPLs embarque sa propre *colour palette* ainsi que les seules *palettes* communes utiles. Toutes les *palettes* inutilisées ont été supprimées (le *node shadow* est désactivé afin de mieux visualiser les drawings *shadow* dans cet exemple).  
-  ![tpl pickaxe](pickaxe-TPL.webp "pickaxe_v002.tpl")
-  ![tpl JulietteSummer](JulietteSummer-TPL.webp "JulietteSummer_v025.tpl")
-  ![tpl sophieSummer](sophieSummer-TPL.webp "sophieSummer_v031.tpl")
-  ![tpl seatBelt](seatBelt-TPL.webp "seatBelt_v002.tpl")
+  ![tpl pickaxe](pickaxe-TPL.webp "pickaxe_v002.tpl | ©BigCompanyProd_2025")
+  ![tpl JulietteSummer](JulietteSummer-TPL.webp "JulietteSummer_v025.tpl | ©BigCompanyProd_2025")
+  ![tpl sophieSummer](sophieSummer-TPL.webp "sophieSummer_v031.tpl | ©BigCompanyProd_2025")
+  ![tpl seatBelt](seatBelt-TPL.webp "seatBelt_v002.tpl | ©BigCompanyProd_2025")
 
   Regardons le plan sh200 une fois le build fait (import de tous les assets : TPL & background) :
   on peut voir dans la *node-view* les 4 TPLs importés (pickaxe_v002, julietteSummer_v025, seatBelt_v002, sophieSummer_v031).  
@@ -348,7 +348,7 @@ Par expérience, un temps d'import de TPL peut passer de 30 secondes à 1 second
   Les 4 TPLs utilisent pour leur *line* les 2 mêmes textures (T_Charcoal, T_Rough) de la *colour palette* POLO_PENCIL_TEXT. Les 2 personnages ont chacun un *Master Controller* (display : Dis_julietteSummer_MC et Dis_sophieSummer_MC) ; ils utilisent la même *colour palette* RIG et leur ombre au sol utilise la même *colour palette* SHADOW.  
   Toutes les *palettes* communes partagent leurs *colours* avec les TPLs qui en ont besoin. Pas de duplicata, pas de pollution !
 
-  ![exemple import palettes](tpl-import.webp "Polo sans bobo | © Big Company")
+  ![exemple import palettes](tpl-import.webp "Polo sans bobo | ©BigCompanyProd_2025")
   
 
 ### Étape 6 : Nettoyage des *TPLs*
