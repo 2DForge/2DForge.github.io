@@ -62,7 +62,7 @@ ___
 
 ___
 
-## Scripting
+## Documentation
 
   <div class="mt-6">
 
@@ -73,6 +73,10 @@ ___
   [Toon Boom documentation {{< icon "link" >}}](https://docs.toonboom.com/) 
   {{< /alert >}}
   </div>
+
+___
+
+## Scripting
 
   <div class="mt-6">
 

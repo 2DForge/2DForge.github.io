@@ -61,7 +61,7 @@ ___
 
 ___
 
-## Scripting
+## Documentation
 
   <div class="mt-6">
 
@@ -74,6 +74,10 @@ ___
   </div>
 
   <div class="mt-6">
+  
+___
+
+## Scripting
 
   {{< alert icon="code">}}
   **Toon Boom scripting interface**  
