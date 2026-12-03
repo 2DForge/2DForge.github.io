@@ -4,8 +4,13 @@ none = "none"
 [[main]]
 name = "Contact"
 pageRef = "/contact/"
-identifier = "MGOEn0P7QN"
-weight = 9_999
+weight = 20
+
+[[main]]
+name = "Liens"
+pageRef = "/links/"
+weight = 10
+
 
 [[footer]]
 none = "none"
