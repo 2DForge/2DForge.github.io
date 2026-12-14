@@ -7,7 +7,7 @@ categories: ['Pipeline', 'Colour Palettes']
 keywords: ['animation 2D', 'pipeline', 'colour palettes', 'antipollution', 'toon boom' ]
 description: 'Toon Boom Harmony : un protocole éprouvé en production pour éviter la pollution des colour palettes (doublons, TPL, pencil textures) et alléger votre serveur.'
 summary: 'Harmony permet une gestion très ouverte des colour palettes, mais, sans contrôle fin, la pollution des "colour palettes" peut vite devenir apocalyptique ! Cette pollution a des impacts directs sur les performances du logiciel mais aussi sur le serveur qui répertorie tous les fichiers colour palettes. Voici un protocole pour y remédier.'
-featured: 'featured.png'
+featureimage: 'featured.webp'
 showHero: true
 heroStyle: 'background'
 layoutBackgroundBlur: true
